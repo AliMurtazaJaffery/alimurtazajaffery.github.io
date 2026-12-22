@@ -107,79 +107,94 @@
       </p>
     </div>
 
-    <!-- PROJECT: GARMIN VITALS -->
-    <section class="section container" aria-labelledby="garmin-title">
-      <article class="project reveal">
-        <div class="project-head">
-          <div>
-            <p class="project-kicker">macOS · Local-first · AI</p>
-            <h2 id="garmin-title" class="project-title">Garmin Vitals</h2>
+    <!-- PROJECTS -->
+    <section class="section container" aria-label="Projects">
+      <div class="project-list">
+
+        <!-- PROJECT: GARMIN VITALS -->
+        <article class="project reveal" id="garmin-vitals" aria-labelledby="garmin-title">
+          <div class="project-head">
+            <div>
+              <p class="project-kicker">macOS · Local-first · AI</p>
+              <h2 id="garmin-title" class="project-title">Garmin Vitals</h2>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-primary btn-sm" href="https://github.com/AliMurtazaJaffery/garmin-vitals" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-github"/></svg>
+                View on GitHub
+              </a>
+            </div>
           </div>
-          <div class="project-actions">
-            <a class="btn btn-primary btn-sm" href="https://github.com/AliMurtazaJaffery/garmin-vitals" target="_blank" rel="noopener">
-              <svg aria-hidden="true"><use href="#i-github"/></svg>
-              View on GitHub
-            </a>
+
+          <p class="project-summary">
+            A private, local-first Garmin health dashboard for macOS. Garmin Vitals pulls your Garmin Connect history
+            into a local SQLite archive, turns it into a clean tabbed dashboard, and layers AI on top of your real data
+            — long-term trends, averages, activity breakdowns, an AI recovery brief and grounded chat, all from a native
+            menu bar app.
+          </p>
+
+          <ul class="project-highlights">
+            <li>Native SwiftUI menu bar app and expanded dashboard window, backed by a Python FastAPI + SQLite API.</li>
+            <li>Syncs daily summaries, sleep stages, HRV, Body Battery, stress, training readiness and load, activities, personal records and race predictions.</li>
+            <li>AI recovery briefs and streaming chat grounded in the local archive, with natural-language date ranges.</li>
+            <li>An MCP server exposes the archive to OpenCode, plus environment context from Open-Meteo weather and air quality.</li>
+          </ul>
+
+          <ul class="chips project-tags" aria-label="Technologies">
+            <li>Swift</li><li>SwiftUI</li><li>Python</li><li>FastAPI</li><li>SQLite</li><li>Garmin Connect</li><li>MCP</li><li>OpenCode Go</li>
+          </ul>
+
+          <div class="gallery">
+            <figure>
+              <a href="assets/projects/garmin-today.jpg" target="_blank" rel="noopener" aria-label="Open Today at a Glance screenshot">
+                <img src="assets/projects/garmin-today.jpg" alt="Garmin Vitals Today at a Glance dashboard with daily KPI cards" width="1200" height="917" loading="lazy" />
+              </a>
+              <figcaption><strong>Today at a Glance</strong>Daily KPI cards with personal baseline outlier badges.</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/projects/garmin-current.jpg" target="_blank" rel="noopener" aria-label="Open Current Values screenshot">
+                <img src="assets/projects/garmin-current.jpg" alt="Garmin Vitals Current Values screen with grouped metric tiles" width="1200" height="917" loading="lazy" />
+              </a>
+              <figcaption><strong>Current Values</strong>Every latest metric grouped into focused sections.</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/projects/garmin-trends.jpg" target="_blank" rel="noopener" aria-label="Open Trends screenshot">
+                <img src="assets/projects/garmin-trends.jpg" alt="Garmin Vitals Trends screen with Swift Charts for HRV, sleep and training load" width="1200" height="917" loading="lazy" />
+              </a>
+              <figcaption><strong>Trends</strong>Swift Charts with per-chart interval tabs and AI analysis.</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/projects/garmin-averages.jpg" target="_blank" rel="noopener" aria-label="Open Averages screenshot">
+                <img src="assets/projects/garmin-averages.jpg" alt="Garmin Vitals Averages by Interval screen showing rolling averages" width="1200" height="917" loading="lazy" />
+              </a>
+              <figcaption><strong>Averages by Interval</strong>Rolling averages from 7 days all the way to all time.</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/projects/garmin-activities.jpg" target="_blank" rel="noopener" aria-label="Open Activities screenshot">
+                <img src="assets/projects/garmin-activities.jpg" alt="Garmin Vitals Activities screen with activity-type tabs and session charts" width="1200" height="917" loading="lazy" />
+              </a>
+              <figcaption><strong>Activities</strong>Type tabs, breakdown, charts and per-session AI coaching.</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/projects/garmin-ai.jpg" target="_blank" rel="noopener" aria-label="Open AI Recovery Brief and Chat screenshot">
+                <img src="assets/projects/garmin-ai.jpg" alt="Garmin Vitals AI Recovery Brief and grounded chat panel" width="1200" height="917" loading="lazy" />
+              </a>
+              <figcaption><strong>AI Recovery Brief &amp; Chat</strong>Grounded in the local SQLite archive, not generic advice.</figcaption>
+            </figure>
           </div>
-        </div>
+        </article>
 
-        <p class="project-summary">
-          A private, local-first Garmin health dashboard for macOS. Garmin Vitals pulls your Garmin Connect history
-          into a local SQLite archive, turns it into a clean tabbed dashboard, and layers AI on top of your real data
-          — long-term trends, averages, activity breakdowns, an AI recovery brief and grounded chat, all from a native
-          menu bar app.
-        </p>
+        <!--
+          ADDING ANOTHER PROJECT:
+          Copy the entire <article class="project reveal" ...> ... </article> block above,
+          paste it here, and update:
+            - the article id and aria-labelledby (give the <h2> a unique id too)
+            - the kicker, title, summary, highlights, links and technology chips
+            - the screenshots in .gallery (put new images in assets/projects/<project-name>/)
+          The list styling and dividers between projects are handled automatically.
+        -->
 
-        <ul class="project-highlights">
-          <li>Native SwiftUI menu bar app and expanded dashboard window, backed by a Python FastAPI + SQLite API.</li>
-          <li>Syncs daily summaries, sleep stages, HRV, Body Battery, stress, training readiness and load, activities, personal records and race predictions.</li>
-          <li>AI recovery briefs and streaming chat grounded in the local archive, with natural-language date ranges.</li>
-          <li>An MCP server exposes the archive to OpenCode, plus environment context from Open-Meteo weather and air quality.</li>
-        </ul>
-
-        <ul class="chips project-tags" aria-label="Technologies">
-          <li>Swift</li><li>SwiftUI</li><li>Python</li><li>FastAPI</li><li>SQLite</li><li>Garmin Connect</li><li>MCP</li><li>OpenCode Go</li>
-        </ul>
-
-        <div class="gallery">
-          <figure>
-            <a href="assets/projects/garmin-today.jpg" target="_blank" rel="noopener" aria-label="Open Today at a Glance screenshot">
-              <img src="assets/projects/garmin-today.jpg" alt="Garmin Vitals Today at a Glance dashboard with daily KPI cards" width="1200" height="917" loading="lazy" />
-            </a>
-            <figcaption><strong>Today at a Glance</strong>Daily KPI cards with personal baseline outlier badges.</figcaption>
-          </figure>
-          <figure>
-            <a href="assets/projects/garmin-current.jpg" target="_blank" rel="noopener" aria-label="Open Current Values screenshot">
-              <img src="assets/projects/garmin-current.jpg" alt="Garmin Vitals Current Values screen with grouped metric tiles" width="1200" height="917" loading="lazy" />
-            </a>
-            <figcaption><strong>Current Values</strong>Every latest metric grouped into focused sections.</figcaption>
-          </figure>
-          <figure>
-            <a href="assets/projects/garmin-trends.jpg" target="_blank" rel="noopener" aria-label="Open Trends screenshot">
-              <img src="assets/projects/garmin-trends.jpg" alt="Garmin Vitals Trends screen with Swift Charts for HRV, sleep and training load" width="1200" height="917" loading="lazy" />
-            </a>
-            <figcaption><strong>Trends</strong>Swift Charts with per-chart interval tabs and AI analysis.</figcaption>
-          </figure>
-          <figure>
-            <a href="assets/projects/garmin-averages.jpg" target="_blank" rel="noopener" aria-label="Open Averages screenshot">
-              <img src="assets/projects/garmin-averages.jpg" alt="Garmin Vitals Averages by Interval screen showing rolling averages" width="1200" height="917" loading="lazy" />
-            </a>
-            <figcaption><strong>Averages by Interval</strong>Rolling averages from 7 days all the way to all time.</figcaption>
-          </figure>
-          <figure>
-            <a href="assets/projects/garmin-activities.jpg" target="_blank" rel="noopener" aria-label="Open Activities screenshot">
-              <img src="assets/projects/garmin-activities.jpg" alt="Garmin Vitals Activities screen with activity-type tabs and session charts" width="1200" height="917" loading="lazy" />
-            </a>
-            <figcaption><strong>Activities</strong>Type tabs, breakdown, charts and per-session AI coaching.</figcaption>
-          </figure>
-          <figure>
-            <a href="assets/projects/garmin-ai.jpg" target="_blank" rel="noopener" aria-label="Open AI Recovery Brief and Chat screenshot">
-              <img src="assets/projects/garmin-ai.jpg" alt="Garmin Vitals AI Recovery Brief and grounded chat panel" width="1200" height="917" loading="lazy" />
-            </a>
-            <figcaption><strong>AI Recovery Brief &amp; Chat</strong>Grounded in the local SQLite archive, not generic advice.</figcaption>
-          </figure>
-        </div>
-      </article>
+      </div>
     </section>
   </main>
 

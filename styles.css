@@ -648,45 +648,13 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
   line-height: 1.5;
 }
 
-/* ---------- Explore links ---------- */
-.explore-list { border-top: 1px solid var(--border); }
-.explore-list li { border-bottom: 1px solid var(--border); }
-.explore-list a {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  padding: 18px 2px;
-}
-.explore-title {
-  display: block;
-  font-size: 1rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  transition: color 0.2s ease;
-}
-.explore-desc {
-  display: block;
-  margin-top: 2px;
-  max-width: 620px;
-  font-size: 0.87rem;
-  color: var(--text-muted);
-  line-height: 1.55;
-}
-.explore-list svg {
-  width: 16px;
-  height: 16px;
-  flex: 0 0 16px;
-  color: var(--text-faint);
-  transition: transform 0.2s ease, color 0.2s ease;
-}
-.explore-list a:hover .explore-title { color: var(--accent); }
-.explore-list a:hover svg {
-  color: var(--accent);
-  transform: translateX(3px);
-}
-
 /* ---------- Projects ---------- */
+.project-list { display: flex; flex-direction: column; }
+.project + .project {
+  margin-top: clamp(48px, 6vw, 72px);
+  padding-top: clamp(48px, 6vw, 72px);
+  border-top: 1px solid var(--border);
+}
 .project-kicker {
   margin-bottom: 6px;
   font-family: var(--font-mono);
