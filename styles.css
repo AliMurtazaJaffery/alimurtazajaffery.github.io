@@ -752,6 +752,14 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
   gap: 8px;
   margin-top: 24px;
 }
+.project-why-copy {
+  max-width: 720px;
+  margin-top: 16px;
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+.project-why-copy p + p { margin-top: 14px; }
 .project-detail > .section-label { margin-bottom: 14px; }
 .project-highlights {
   display: flex;
