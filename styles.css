@@ -338,10 +338,9 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
   max-width: 100%;
 }
 .hero-photo img {
+  display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
   border-radius: 16px;
   border: 1px solid var(--border);
   box-shadow: var(--shadow);
