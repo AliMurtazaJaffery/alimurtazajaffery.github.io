@@ -59,41 +59,21 @@
     });
   }
 
-  /* ---------------- Header state & scrollspy ---------------- */
-  const navLinks = $$('.nav-links a');
-  const sections = ['about', 'experience', 'education', 'contact']
-    .map((id) => document.getElementById(id))
-    .filter(Boolean);
-
+  /* ---------------- Header scrolled state ---------------- */
   let ticking = false;
 
   function onScroll() {
     const y = window.scrollY || window.pageYOffset;
     if (header) header.classList.toggle('scrolled', y > 8);
-
-    let current = '';
-    const probe = y + window.innerHeight * 0.3;
-    sections.forEach((section) => {
-      const top = section.getBoundingClientRect().top + y;
-      if (top <= probe) current = section.id;
-    });
-
-    navLinks.forEach((link) => {
-      link.classList.toggle('is-active', link.getAttribute('href') === '#' + current);
-    });
-
     ticking = false;
   }
 
-  function requestScroll() {
+  window.addEventListener('scroll', () => {
     if (!ticking) {
       ticking = true;
       window.requestAnimationFrame(onScroll);
     }
-  }
-
-  window.addEventListener('scroll', requestScroll, { passive: true });
-  window.addEventListener('resize', requestScroll);
+  }, { passive: true });
   onScroll();
 
   /* ---------------- Reveal on scroll ---------------- */

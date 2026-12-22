@@ -7,19 +7,24 @@ Personal portfolio for **S M Ali Murtaza Jaffery**, hosted on GitHub Pages at
 
 A small, dependency-free static site — no build step, no framework:
 
-- `index.html` — content and accessible markup (semantic sections, SVG icons, JSON-LD, SEO/OG tags)
+- `index.html` — home: intro, about, facts and links to the other pages
+- `career.html` — experience, education (with logos), certification and skills
+- `projects.html` — projects, including **Garmin Vitals** with screenshots
+- `contact.html` — contact details and copy-email button
 - `styles.css` — minimal design system with light/dark themes, responsive layout and subtle reveal animations
-- `main.js` — theme toggle, mobile menu, scrollspy, Hong Kong live clock, copy-email toast
-- `assets/` — portrait, school logos, `favicon.svg`, `og.jpg`
+- `main.js` — theme toggle, mobile menu, Hong Kong live clock, copy-email toast
+- `assets/` — portrait, school logos, project screenshots, `favicon.svg`, `og.jpg`
 - `resume.pdf` — résumé served at `/resume.pdf`
 - `404.html` — custom not-found page
+- `robots.txt`, `sitemap.xml`
 
 ## Updating content
 
-- **Résumé:** replace `resume.pdf` with your updated PDF (keep the same filename).
-- **Experience / education / skills:** edit the relevant section in `index.html`.
-- **Social links / email:** update the `mailto:` and social `href`s in `index.html` (and the
-  `sameAs` URLs in the JSON-LD block in `<head>`).
+- **Résumé:** replace `resume.pdf` at the repository root with your updated PDF (keep the same filename).
+- **Experience / education / skills:** edit `career.html`.
+- **Projects:** edit `projects.html` and add images under `assets/projects/`.
+- **Social links / email:** update the `mailto:` and social `href`s in every page's header/footer
+  (and the `sameAs` URLs in the JSON-LD block in `index.html`).
 
 ## Local preview
 
