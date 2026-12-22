@@ -9,7 +9,8 @@ A small, dependency-free static site — no build step, no framework:
 
 - `index.html` — home: intro, about and facts
 - `career.html` — experience, education (with logos), certification and skills
-- `projects.html` — repeatable project entries, starting with **Garmin Vitals** and its screenshots
+- `projects.html` — project cards linking to each project's detail page
+- `projects/garmin-vitals.html` — **Garmin Vitals** detail page with highlights and screenshots
 - `contact.html` — contact details and copy-email button
 - `styles.css` — minimal design system with light/dark themes, responsive layout and subtle reveal animations
 - `main.js` — theme toggle, mobile menu, Hong Kong live clock, copy-email toast
@@ -22,16 +23,20 @@ A small, dependency-free static site — no build step, no framework:
 
 - **Résumé:** replace `resume.pdf` at the repository root with your updated PDF (keep the same filename).
 - **Experience / education / skills:** edit `career.html`.
-- **Projects:** edit `projects.html`. Each project is one `<article class="project reveal">` block inside
-  `.project-list`; the spacing and divider between projects are automatic. To add a project, copy the
-  Garmin Vitals `<article>…</article>` block and paste it below the existing one, then update:
-  1. the article `id` and `aria-labelledby`, and give its `<h2>` a unique `id`;
-  2. the kicker, title, summary, highlights, links and technology chips;
-  3. the screenshots inside `.gallery` (or delete the gallery if the project has no images).
-
-  Put each project's images in its own folder, e.g. `assets/projects/my-project/shot-1.jpg`, and
-  repeat `<figure>` blocks inside its `.gallery` — the gallery automatically switches from two
-  columns on desktop to one column on mobile.
+- **Projects:** `projects.html` is a grid of project cards. Each card is one
+  `<article class="project-card reveal">` block linking to a detail page. To add a project:
+  1. Create `projects/<slug>.html` by copying `projects/garmin-vitals.html` and updating its
+     title, meta tags, text, screenshots and GitHub link. Detail pages use `../` paths for
+     shared assets (`../styles.css`, `../resume.pdf`, `../assets/...`).
+  2. Put new images in `assets/projects/<slug>/` and reference them from the detail page as
+     `../assets/projects/<slug>/...`.
+  3. In `projects.html`, copy the Garmin Vitals card block, paste it inside `.project-grid`,
+     and update its `href` (to `projects/<slug>.html`), cover image, meta, title and
+     description. Cards automatically flow into 3 columns on desktop, 2 on tablet and 1 on
+     mobile.
+  4. Add the new detail URL to `sitemap.xml`.
+- **Last updated date:** each page's footer has a `Last updated:` date — bump it when you
+  change content.
 - **Social links / email:** update the `mailto:` and social `href`s in every page's header/footer
   (and the `sameAs` URLs in the JSON-LD block in `index.html`).
 
